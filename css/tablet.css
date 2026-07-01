@@ -1,0 +1,20 @@
+
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .banner-wrapper {
+        height: 280px; 
+    }
+
+    nav {
+        width: 95%;
+    }
+
+    .nav-item {
+        padding: 0 15px;
+        font-size: 13px;
+    }
+    
+    .cert-item-even::before {
+        display: none; 
+    }
+}
